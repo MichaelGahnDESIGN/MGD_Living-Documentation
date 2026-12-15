@@ -35,3 +35,8 @@ bevorzugt; Markdown bleibt der Rückfall. Der Befehl verändert keine Dateien
 und erzeugt bei fehlender Dokumentation keine neue Ablage. Details und
 Installation: [Anleitung](../docs/wissen.md#dokumentation-ansehen),
 [Skill](../skills/wissen-ansehen/SKILL.md).
+
+## Begleitbefehle zu /wissen
+
+- [`/idee`](../skills/idee/SKILL.md) sammelt und priorisiert Verbesserungen. Einträge entstehen erst nach Auswahl.
+- [`/sicherheit`](../skills/sicherheit/SKILL.md) prüft Code, Abhängigkeiten und Skills defensiv. Installationen ändern sich erst nach gesonderter Freigabe.

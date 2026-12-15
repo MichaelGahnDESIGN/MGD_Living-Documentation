@@ -4,7 +4,13 @@ Dieses Repository folgt einer einfachen, nachvollziehbaren Versionsgeschichte.
 Ein Release wird erst eingetragen, wenn der entsprechende Stand veröffentlicht
 ist.
 
-## Unveröffentlicht
+## 0.5.0 — 2026-12-15
+
+### Neue Begleitbefehle zu /wissen
+
+- `/idee` priorisiert Projektverbesserungen mit öffentlicher Vergleichsrecherche. Aufgaben, Living Doku und Playbook ändern sich erst nach Auswahl.
+- `/sicherheit` prüft Code, Abhängigkeiten und Skill-Versionen defensiv. Der Claude Security Audit und ein isolierter Playtest werden separat ausgewiesen. Skill-Updates benötigen eine eigene Freigabe für konkrete Ziele.
+- `/wissen` 1.3.0 verlinkt beide Befehle, startet sie aber nicht automatisch. Befehlsdateien für Claude und Codex sind enthalten.
 
 ### Neu
 
