@@ -76,3 +76,6 @@ abgeleitet werden. Vor der Veröffentlichung gelten mindestens diese Prüfungen:
 2. Keine unbestätigten Aussagen als Tatsachen.
 3. Keine internen Betriebsdetails, die nicht freigegeben sind.
 4. Die Quellversion und der Zeitpunkt der Übernahme sind nachvollziehbar.
+
+## Kompakter aktueller Übergabestand (optional)
+Für längere iterative Arbeiten kann die bestehende Living Documentation eine kurze, gezielt ladbare Übergabe enthalten: aktuelles Ziel, betroffene Pfade/Version, bestätigte Entscheidungen, tatsächlich ausgeführte Prüfungen, nächster Schritt und Blocker. Aktuellen Status überschreiben statt immer neue doppelte Übergabelisten anzuhängen; historische Details bleiben in bestehenden Entscheidungseinträgen/Git, Aufgaben in TODO, Struktur in Graphify. Prüfen statt frühere Chatbehauptungen zu wiederholen, fehlende Nachweise ausdrücklich als nicht geprüft kennzeichnen. Keine zweite Sitzungsdatenbank oder neue Hooks; keine Secrets/Playerdaten. Anregung und Abgrenzung: [MGD GameDev: selektive Studio-Methoden](https://github.com/MichaelGahnDESIGN/MGD-GameDev-Skill/blob/main/skills/mgd-gamedev/references/studio-research.md#selective-studio-workflow).
